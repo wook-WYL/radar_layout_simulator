@@ -1,0 +1,444 @@
+{
+  "schema": "radar-layout-result/v1",
+  "generated_at": "2026-12-20 13:02:37",
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "conventions": {
+    "global": "X right, Y forward; origin is the installation-area center / gimbal reference by default",
+    "yaw": "0 deg points +Y; positive rotates clockwise toward global +X (right)",
+    "local": "x right, y forward, origin is the package front-face center",
+    "sensorOriginMode": "frontCenter",
+    "frontOffsetFromCenter_mm": 22,
+    "protocol": "xSign=+1, ySign=+1 (raw X positive=right, raw Y positive=forward; calibrate on hardware)"
+  },
+  "model": {
+    "packageLength_mm": 44,
+    "packageWidth_mm": 15,
+    "minimumGap_mm": 5,
+    "fov_deg": 120,
+    "verticalFovNote_deg": 70,
+    "minRange_mm": 200,
+    "maxRange_mm": 6000,
+    "boardX_mm": [
+      -350,
+      350
+    ],
+    "boardY_mm": [
+      -300,
+      300
+    ],
+    "roiX_mm": [
+      -4000,
+      4000
+    ],
+    "roiY_mm": [
+      0,
+      5000
+    ],
+    "priorityX_mm": [
+      -1500,
+      1500
+    ],
+    "priorityY_mm": [
+      1000,
+      5000
+    ],
+    "gridStep_mm": 20,
+    "assumptionNote": "Min/max range and 2D FOV are simulation assumptions, not guaranteed specifications."
+  },
+  "layout": {
+    "radar1": {
+      "center_mm": [
+        -212.5,
+        6.25
+      ],
+      "yaw_deg": 31.25,
+      "sensor_origin_mm": [
+        -201.08698832046852,
+        25.058061154804825
+      ],
+      "forward_unit": [
+        0.51877325816052144,
+        0.85491187067294661
+      ],
+      "vertices_mm": [
+        [
+          -230.32485070957858,
+          -8.6672617186009155
+        ],
+        [
+          -217.50117264948437,
+          -16.448860591008735
+        ],
+        [
+          -194.67514929042142,
+          21.167261718600916
+        ],
+        [
+          -207.49882735051563,
+          28.948860591008735
+        ]
+      ],
+      "gap_mm": 389.35029858084283,
+      "within_board": true,
+      "board_margin_mm": 119.67514929042142,
+      "board_violation_mm": 0,
+      "yaw_in_range": true
+    },
+    "radar2": {
+      "center_mm": [
+        212.5,
+        6.25
+      ],
+      "yaw_deg": -31.25,
+      "sensor_origin_mm": [
+        201.08698832046852,
+        25.058061154804825
+      ],
+      "forward_unit": [
+        -0.51877325816052144,
+        0.85491187067294661
+      ],
+      "vertices_mm": [
+        [
+          217.50117264948437,
+          -16.448860591008735
+        ],
+        [
+          230.32485070957858,
+          -8.6672617186009155
+        ],
+        [
+          207.49882735051563,
+          28.948860591008735
+        ],
+        [
+          194.67514929042142,
+          21.167261718600916
+        ]
+      ],
+      "gap_mm": 389.35029858084283,
+      "within_board": true,
+      "board_margin_mm": 119.67514929042142,
+      "board_violation_mm": 0,
+      "yaw_in_range": true
+    },
+    "gap_mm": 389.35029858084283,
+    "requiredGap_mm": 5,
+    "gapMargin_mm": 384.35029858084283,
+    "valid": true,
+    "collision": false,
+    "center_distance_mm": 425,
+    "boardX_mm": [
+      -350,
+      350
+    ],
+    "boardY_mm": [
+      -300,
+      300
+    ],
+    "messages": []
+  },
+  "coverage": {
+    "gridStep_mm": 20,
+    "numCells": 100000,
+    "roiArea_mm2": 4.0E+7,
+    "radar1Area_mm2": 2.74644E+7,
+    "radar2Area_mm2": 2.74644E+7,
+    "coveredArea_mm2": 3.94328E+7,
+    "overlapArea_mm2": 1.5496E+7,
+    "blindArea_mm2": 567200,
+    "roiArea_m2": 40,
+    "radar1Area_m2": 27.4644,
+    "radar2Area_m2": 27.4644,
+    "coveredArea_m2": 39.4328,
+    "overlapArea_m2": 15.496,
+    "blindArea_m2": 0.5672,
+    "coverageRatio": 0.98582,
+    "blindRatio": 0.01418,
+    "overlapRatio_roi": 0.3874,
+    "overlapOverCoverage": 0.39297234789312452,
+    "priorityArea_mm2": 1.2E+7,
+    "priorityArea_m2": 12,
+    "priorityCoveredArea_mm2": 1.2E+7,
+    "priorityCoveredArea_m2": 12,
+    "priorityOverlapArea_mm2": 1.0936E+7,
+    "priorityOverlapArea_m2": 10.936,
+    "priorityCoverageRatio": 1,
+    "usefulOverlapRatio": 0.91133333333333333
+  },
+  "score": 0.72837133333333326,
+  "scoreValid": true,
+  "scoreFormula": "w_coverage*CoverageRatio - w_blind*BlindRatio + w_usefulOverlap*UsefulOverlapRatio",
+  "scoreWeights": {
+    "coverage": 0.65,
+    "blind": 0.25,
+    "usefulOverlap": 0.1
+  },
+  "target": {
+    "target_global_mm": [
+      0,
+      3000
+    ],
+    "radar1": {
+      "detected": true,
+      "local_mm": [
+        -1371.40866910006,
+        2647.6317301862446
+      ],
+      "range_mm": 2981.7302890053293,
+      "angle_deg": -27.383054966094985,
+      "range_ok": true,
+      "angle_ok": true,
+      "global_estimate_mm": [
+        -8.5265128291212022E-14,
+        3000
+      ],
+      "global_error_mm": 8.5265128291212022E-14
+    },
+    "radar2": {
+      "detected": true,
+      "local_mm": [
+        1371.40866910006,
+        2647.6317301862446
+      ],
+      "range_mm": 2981.7302890053293,
+      "angle_deg": 27.383054966094985,
+      "range_ok": true,
+      "angle_ok": true,
+      "global_estimate_mm": [
+        8.5265128291212022E-14,
+        3000
+      ],
+      "global_error_mm": 8.5265128291212022E-14
+    },
+    "both_detected": true,
+    "any_detected": true,
+    "state": "双雷达重叠覆盖",
+    "both_count": 2,
+    "bearing_deg": 0,
+    "dual_global_estimate_mm": [
+      0,
+      3000
+    ],
+    "dual_difference_mm": 1.7053025658242404E-13,
+    "dual_max_error_mm": 8.5265128291212022E-14
+  },
+  "parameters": {
+    "modelVersion": "1.0",
+    "lengthUnit": "mm",
+    "angleUnit": "deg",
+    "packageLength_mm": 44,
+    "packageWidth_mm": 15,
+    "minGap_mm": 5,
+    "boardX_mm": [
+      -350,
+      350
+    ],
+    "boardY_mm": [
+      -300,
+      300
+    ],
+    "yawRange_deg": [
+      -180,
+      180
+    ],
+    "gimbal_mm": [
+      0,
+      0
+    ],
+    "fov_deg": 120,
+    "verticalFov_deg": 70,
+    "maxRange_mm": 6000,
+    "minRange_mm": 200,
+    "sensorOriginMode": "frontCenter",
+    "roiX_mm": [
+      -4000,
+      4000
+    ],
+    "roiY_mm": [
+      0,
+      5000
+    ],
+    "viewX_mm": [
+      -5400,
+      5400
+    ],
+    "viewY_mm": [
+      -1200,
+      6900
+    ],
+    "gridStep_mm": 20,
+    "priorityX_mm": [
+      -1500,
+      1500
+    ],
+    "priorityY_mm": [
+      1000,
+      5000
+    ],
+    "roiSearch": {
+      "widthMin_mm": 3000,
+      "widthMax_mm": 9000,
+      "widthStep_mm": 200,
+      "depthMin_mm": 5000,
+      "depthMax_mm": 7200,
+      "depthStep_mm": 100,
+      "yMin_mm": 0,
+      "minCoverageRatio": 0.985
+    },
+    "radar1": {
+      "x": -212.5,
+      "y": 6.25,
+      "yaw": 31.25
+    },
+    "radar2": {
+      "x": 212.5,
+      "y": 6.25,
+      "yaw": -31.25
+    },
+    "target_mm": [
+      0,
+      3000
+    ],
+    "weights": {
+      "coverage": 0.65,
+      "blind": 0.25,
+      "usefulOverlap": 0.1
+    },
+    "search": {
+      "coarseGridStep_mm": 100,
+      "refineGridStep_mm": 50,
+      "positionStep_mm": 25,
+      "yawStep_deg": 5,
+      "localStepXY_mm": 25,
+      "localStepYaw_deg": 5,
+      "minStepXY_mm": 3.125,
+      "minStepYaw_deg": 0.625,
+      "maxSeeds": 6,
+      "maxIterations": 80,
+      "minBoardMargin_mm": 5
+    },
+    "protocol": {
+      "xSign": 1,
+      "ySign": 1
+    }
+  },
+  "recommendation": {
+    "source": "radar.optimizeLayout",
+    "bestScore": 0.72837133333333326,
+    "initialScore": 0.11160200000000003,
+    "scoreImprovement": 0.61676933333333328,
+    "method": "对称三参数粗搜 + 六自由度坐标模式搜索 + 最终栅格复评",
+    "coarseCandidates": 13300,
+    "feasibleCoarse": 10110,
+    "evaluations": 14415,
+    "seedCount": 7,
+    "elapsed_s": 6.4671344,
+    "coarseGridStep_mm": 100,
+    "refineGridStep_mm": 50,
+    "finalGridStep_mm": 20,
+    "initialSnapshot": {
+      "status": {
+        "valid": true,
+        "collision": false,
+        "gap_mm": 342.77015711134163,
+        "requiredGap_mm": 5,
+        "gapMargin_mm": 337.77015711134163,
+        "meetsGap": true,
+        "outOfBoard": [
+          false,
+          false
+        ],
+        "boardViolation_mm": [
+          0,
+          0
+        ],
+        "boardMargin_mm": [
+          133.01486803289797,
+          134.63296375474405
+        ],
+        "withinBoard": true,
+        "yawInRange": [
+          true,
+          true
+        ],
+        "yawMargin_deg": [
+          107.30769230769231,
+          49.615384615384613
+        ],
+        "anglesOk": true,
+        "statusTitle": "安装约束通过",
+        "statusMessage": "无碰撞 · 最小间隙 342.77 mm（要求 ≥ 5.00 mm）· 封装均在底板内",
+        "messages": [],
+        "vertices1": [
+          [
+            -174.97741384072603,
+            -7.4554736836285578
+          ],
+          [
+            -170.51486803289797,
+            6.8653393139996277
+          ],
+          [
+            -212.52258615927397,
+            19.955473683628558
+          ],
+          [
+            -216.98513196710203,
+            5.6346606860003723
+          ]
+        ],
+        "vertices2": [
+          [
+            215.36703624525595,
+            14.79129638704166
+          ],
+          [
+            205.64830531454786,
+            26.216981009702046
+          ],
+          [
+            172.13296375474405,
+            -2.29129638704166
+          ],
+          [
+            181.85169468545214,
+            -13.716981009702046
+          ]
+        ]
+      },
+      "score": 0.11160200000000003,
+      "coverage": {
+        "gridStep_mm": 20,
+        "numCells": 100000,
+        "roiArea_mm2": 4.0E+7,
+        "radar1Area_mm2": 1.6024E+7,
+        "radar2Area_mm2": 3.07E+6,
+        "coveredArea_mm2": 1.60712E+7,
+        "overlapArea_mm2": 3.0228E+6,
+        "blindArea_mm2": 2.39288E+7,
+        "roiArea_m2": 40,
+        "radar1Area_m2": 16.024,
+        "radar2Area_m2": 3.07,
+        "coveredArea_m2": 16.0712,
+        "overlapArea_m2": 3.0228,
+        "blindArea_m2": 23.9288,
+        "coverageRatio": 0.40178,
+        "blindRatio": 0.59822,
+        "overlapRatio_roi": 0.07557,
+        "overlapOverCoverage": 0.18808800836278561,
+        "priorityArea_mm2": 1.2E+7,
+        "priorityArea_m2": 12,
+        "priorityCoveredArea_mm2": 2.45E+6,
+        "priorityCoveredArea_m2": 2.45,
+        "priorityOverlapArea_mm2": 0,
+        "priorityOverlapArea_m2": 0,
+        "priorityCoverageRatio": 0.20416666666666666,
+        "usefulOverlapRatio": 0
+      }
+    }
+  }
+}

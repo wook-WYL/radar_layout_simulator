@@ -1,0 +1,1429 @@
+{
+  "tool": "radar_layout_simulator tests/run_all_tests.m",
+  "generatedAt": "2026-12-19 00:05:22",
+  "matlabVersion": "24.1.0.2537033 (R2024a)",
+  "matlabRelease": "2024a",
+  "passed": true,
+  "totalGroups": 9,
+  "passedGroups": 9,
+  "failedGroups": 0,
+  "totalChecks": 270,
+  "duration_s": 46.9965333,
+  "groups": [
+    {
+      "name": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "passed": true,
+      "checks": 23,
+      "duration_s": 0.1274809,
+      "error": ""
+    },
+    {
+      "name": "坐标转换与协议符号适配",
+      "passed": true,
+      "checks": 22,
+      "duration_s": 0.0930232,
+      "error": ""
+    },
+    {
+      "name": "探测区域、ROI 面积与栅格收敛",
+      "passed": true,
+      "checks": 37,
+      "duration_s": 0.1630868,
+      "error": ""
+    },
+    {
+      "name": "自动布局优化与推荐可行性",
+      "passed": true,
+      "checks": 15,
+      "duration_s": 6.4578581,
+      "error": ""
+    },
+    {
+      "name": "LD2450官方串口帧编解码与流式解析",
+      "passed": true,
+      "checks": 23,
+      "duration_s": 0.107248,
+      "error": ""
+    },
+    {
+      "name": "270°云台映射、CRC与上下位机帧协议",
+      "passed": true,
+      "checks": 34,
+      "duration_s": 3.9558585,
+      "error": ""
+    },
+    {
+      "name": "目标跟踪/预测与串口闭环仿真",
+      "passed": true,
+      "checks": 32,
+      "duration_s": 1.4397761,
+      "error": ""
+    },
+    {
+      "name": "GUI 交互、动态目标与实时重绘",
+      "passed": true,
+      "checks": 68,
+      "duration_s": 27.9321597,
+      "error": ""
+    },
+    {
+      "name": "推荐保存与导出产物一致性",
+      "passed": true,
+      "checks": 16,
+      "duration_s": 6.6890235,
+      "error": ""
+    }
+  ],
+  "checks": [
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "平行并排间隙应为 85 mm",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "平行并排 85 mm 应合法",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "并排合法布局不应越出底板",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "前后排列间隙应为 500-44=456 mm",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "前后排列 456 mm 应合法且仍在默认底板内",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "交叉旋转间隙应为 170.5 mm",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "交叉旋转但未接触时 SAT 应为不相交",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "交叉旋转用例应满足约束",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "明显重叠的两个封装 SAT 应判相交",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "重叠封装应碰撞且不可用",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "两矩形恰好接触时也应判为碰撞/不可安装",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "间隙恰为 5 mm 应满足含边界的 minGap=5 mm",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "间隙 4.9 mm：无碰撞但小于 5 mm，应不合法",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "初始布局应合法，精确间隙应为 258.280699909994 mm",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "默认最小间隙应为 5 mm",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "雷达1越出底板时 outOfBoard(1) 应为 true",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "底板 x=350、封装右边352.5 的越界量应为 2.5 mm",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "旋转封装越界应由旋转后的顶点检出，而不是只看中心",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "超出 yawRange_deg 的角度应导致布局不合法",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "yaw 越界量应为 -15 deg",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "封装间隙应为旋转矩形真实最短距离，不能用中心距代替",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "负封装长度应被 validateParams 拒绝",
+      "passed": true
+    },
+    {
+      "group": "封装几何约束（SAT + 精确间隙 + 板边界）",
+      "message": "minRange >= maxRange 应被 validateParams 拒绝",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "yaw=0 旋转矩阵应为单位阵",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "yaw=+90° 时局部正前方向应映到全局 +X（右）",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "yaw=+90° 时局部 +x（右）应映到全局 -Y",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "雷达1前端中心应为 (-165.556, 15.556) mm 附近",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "前端偏移量为 22 mm，沿 yaw=-45° 的局部 +y",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "雷达2前端中心应由相同公式给出",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "局部原点 (0,0) 转到全局必须等于前端探测原点",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "yaw=0 平移已知点转换错误",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "yaw=0 已知全局点反算错误",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "yaw=+90° 已知点转换错误",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "yaw=+90° 已知点反算错误",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "多角度正反转换最大误差应小于 1e-8 mm",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "示例目标 (0,3000) 应位于双雷达重叠区",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "双雷达局部坐标回算的全局坐标应一致（残差 <1e-9 mm）",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "默认协议适配应为恒等映射",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "xSign=-1 应镜像 X 而不改 Y",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "协议标定后的局部坐标应统一进入后续全局转换",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "目标(100,100)方位角应为+45°",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "目标(-100,100)方位角应为-45°",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "正前方方位角应为0°",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "正后方方位角应为180°",
+      "passed": true
+    },
+    {
+      "group": "坐标转换与协议符号适配",
+      "message": "云台中心可配置，方位角应相对该中心计算",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "测试用单雷达前端原点应为 (0,22)",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "正前方 local(0,1000) 应在范围内，角度 0°",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "全局(0,1022)应相对前端原点(0,22)得到局部 y=1000，而非相对封装中心",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "最小距离边界 local y=200 应视为在范围内",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "最小探测距离以内（199.9mm）应不在范围内",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "最大距离边界 local y=6000 应视为在范围内",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "最大探测距离以外 0.1mm 应不在范围内",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "水平视场 +60° 边界应视为覆盖",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "水平视场 -60° 边界应视为覆盖",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "超出 +60° 0.01° 应不覆盖",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "超出 -60° 0.01° 应不覆盖",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "局部 x 为正时角度应为正（右侧），且等于 atan2d(x,y)",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "位于雷达正后方（角度180°）不应覆盖",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "初始布局 (0,3000) 应为双雷达重叠点",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "重叠点在雷达1局部系应有正角度，说明安装方向与视场角已区分",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "初始布局原点 (0,0) 应位于双雷达均无法覆盖的盲区",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "ROI 面积应等于 X跨度*Y跨度=40,000,000 mm²",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "v3 默认 ROI 面积应为 40 m²（8000×5000 mm）",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "并集面积+盲区面积应等于 ROI 面积（不重不漏）",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "两个单雷达面积之和应等于并集+重叠",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "重叠面积不能超过任一单雷达面积",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "覆盖率与盲区率之和应为1",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "重叠/总覆盖应等于 overlapArea/coveredArea",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "重叠占总覆盖的比例应在 [0,1)",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "栅格盲区掩码应恰为并集的逻辑非",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "overlap 应恰为 cov1&cov2",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "分类图绿色像素数应等于重叠掩码数",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "统计栅格边界必须严格等于 ROI 边界",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "仅改变绘图视野不得改变覆盖率/盲区面积统计",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "初始布局覆盖率数值基线应一致（v3 ROI）",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "初始布局盲区面积基线应为 0.3640 m²（v3 ROI）",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "初始布局重叠面积基线应为 5.1088 m²（v3 ROI）",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "默认 ROI 应恰为 40 m²",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "解析环形扇区面积相对误差应 <0.2%（实际 0.0040%）",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "远离 ROI 的雷达贡献面积应为 0",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "栅格由20mm加密到10mm时覆盖/重叠面积相对变化应 <0.05%",
+      "passed": true
+    },
+    {
+      "group": "探测区域、ROI 面积与栅格收敛",
+      "message": "评分函数必须严格等于 w1*CoverageRatio-w2*BlindRatio+w3*UsefulOverlapRatio",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "优化器返回的最优布局必须满足碰撞/间隙/底板约束",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "最优布局间隙必须 >= 5 mm",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "最优评分不得低于初始评分的基线",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "默认问题下优化应有实质评分提升",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "最优布局应同时有较高 ROI 覆盖和有用的走廊重叠",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "优化报告评分必须与在最终栅格上重算的评分一致",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "优化报告的最优覆盖面积必须可复算",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "外展/内聚对称粗搜应实际遍历大量候选并过滤出可行集",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "默认最优解应有正的间隙余量，而不是仅刚好等于阈值",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "默认最优布局应满足优化器的>=5 mm底板装配余量偏好",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "v2 小封装场景应找到左右向内聚焦的对称解",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "默认优化评分/初始评分应符合 v3 数值基线（44×15mm + 8000×5000 ROI）",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "对推荐布局的ROI优化应回到v3默认稳定解8000×5000mm/40m²",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "ROI优化候选应满足>=98.5%覆盖质量，结果可被coverageStats复算",
+      "passed": true
+    },
+    {
+      "group": "自动布局优化与推荐可行性",
+      "message": "优化ROI必须完整包含优先目标走廊，不能靠裁掉核心区域刷高比例",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "官方常量应为30字节/3目标/256000 8N1/速度cm/s",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "上报帧头/帧尾应为 AA FF 03 00 / 55 CC",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "官方示例帧应恰好30字节",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "官方示例应解码为 x=-782,y=1713,speed=-16cm/s,res=320mm",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "官方示例目标2/3全零槽应判为不存在",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "重编码官方目标必须逐字节还原官方示例帧",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "符号位编码原始字应符合官方规则",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "LD2450符号位编码/解码应可逆",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "raw=0x8000与0都应解码为0（0x0000只用于缺失槽）",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "三目标整帧应保持小端/正负号/速度/分辨率语义",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "中间缺失目标槽必须编码为全零且解码跳过",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "单目标struct与cell输入编码结果应一致",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "无目标帧应为24个零载荷",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "超过15位幅值上限的符号位编码应被拒绝",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "低于-32767的符号位编码应被拒绝",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "标准帧超过3个目标应被拒绝",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "错误帧尾55 CC应被解码器拒绝",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "流式解析器应保留7字节残帧并丢弃3字节垃圾",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "分片到达的官方帧应在补齐后解码",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "一个chunk内的两帧应全部解码",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "坏帧尾应重新同步到下一帧头，坏帧不得进入目标列表",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "chunk末尾部分帧头前缀应跨chunk保留",
+      "passed": true
+    },
+    {
+      "group": "LD2450官方串口帧编解码与流式解析",
+      "message": "跨chunk拼接的合法无目标帧应被解码",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "270°水平舵机默认中位135°/方位范围[-135,135]°",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "CRC-16/CCITT-FALSE 标准向量123456789应为0x29B1",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "bearing=0应映射中位135°、PWM1500us",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "bearing=+45°应映射180°、PWM≈1833.33us",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "bearing=-90°应映射45°、PWM≈833.33us",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "bearing±135°应映射舵机端点270°/0°",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "bearing=170°超出270°舵机可覆盖方位，应饱和且置saturated",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "首步应向+45°目标限速移动18°至153°，PWM≈1633us",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "第二步继续限速至171°，序号递增",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "限速步进最终应稳定在目标行程180°",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "无有效目标时不得下发新命令，行程/序号保持",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "SET_PAN(seq=1,180.00°,ttl=350ms)应逐字节匹配文档示例",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "SET_PAN载荷应为角度cdeg/使能flags/TTL/保留0，均可解码",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "ACK(seq=1,ack_type=01,status=0,angle=180.00°)应匹配文档示例",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "ACK应回显序号/确认类型/成功状态/实际角度",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "STOP(seq=2)应匹配文档示例且无载荷",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "修改载荷位而不改CRC必须报gimbal:BadCrc",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "尾随多余字节/长度不符应被严格拒绝",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "超过27000(270.00°)的舵机行程命令应被拒绝",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "虚拟舵机应应用180°行程并通过ACK回显",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "STOP应停用虚拟舵机并成功回ACK",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "SerialTransport 构造后默认未打开；回环后端可用于无硬件发送测试",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "串口发送器应按原字节顺序写出PAN_SET/STOP并正确计数",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "发送器记录的字节应仍可独立解码为合法协议帧",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "关闭串口后不得继续发送，必须抛gimbal:PortNotOpen",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "真实串口默认必须先DTR false、后RTS false，再flush/等待1.5s/flush",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "高级选项可关闭DTR/RTS释放和启动等待（默认安全档不受影响）",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "Loopback不触碰真实DTR/RTS/硬件，不引入启动等待",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "启动等待非法负值应被拒绝",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "识别到USB-SERIAL(CH340)时COM11必须排在ELTIMA虚拟COM1/COM2之前",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "PnP缺少COM11名称时仍按可用实际串口优先，不因COM1是第一个而误选",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "同分按COM数字自然大小降序：COM10>COM2>COM1（不是字典序）",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "listSerialPorts应合并serialportlist+Windows注册表/PnP并返回排序首选",
+      "passed": true
+    },
+    {
+      "group": "270°云台映射、CRC与上下位机帧协议",
+      "message": "当前Windows环境应枚举出实际COM候选与PnP描述元数据",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "24s@10Hz默认仿真应为241帧",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "每部雷达每帧原始上报应为官方30字节",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "经编码->流式解析后的槽数应与模拟探测/丢帧真值一致",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "每帧原始数据应以 AA FF 03 00 开头、55 CC 结尾",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "两部雷达全部仿真帧应被增量解析器无错误解码",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "默认轨迹下应保持高任意雷达检测率与有意义的重叠观测率",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "默认轨迹（含0.4~0.6s遮挡丢帧）Kalman航迹应全程可预测，不因短遮挡丢失",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "遮挡期间应进入预测滑行并仍用预测位置下发云台命令",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "跟踪器应既处理双雷达同帧融合，也处理仅单雷达观测帧",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "默认噪声/轨迹下位置误差RMS/P95/最大应在工程合理界内",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "速度估计和0.18s提前预测误差应在合理界内",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "0.18s预测误差应可统计，用于验证预测对超前控制的输入",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "每帧应下发一条16字节PAN_SET且全部CRC/ACK回环成功，STOP ACK成功",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "舵机行程应始终在0..270°，PWM应在500..2500us",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "默认平滑轨迹不应触发限幅/限速，虚拟舵机实际方位应跟上预测方位",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "默认固定种子/轨迹的检测率与位置误差应保持数值基线可复现",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "v3默认配置应启用每次随机路径且不固定pathSeed",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "v4默认随机轨迹包络应放大到X±2800、Y600..4500mm、速度倍率0.70",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "连续两次默认仿真应生成不同seed/不同路径/不同真值轨迹",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "放大后的随机路径全程必须约束在可调包络内（包络在ROI内）",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "默认随机轨迹范围应明显大于旧priority走廊的小轨迹",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "随机路径下检测/跟踪/预测/舵机/ACK闭环仍满足默认工程阈值",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "随机路径下检测/跟踪/预测/舵机/ACK闭环仍满足默认工程阈值",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "给定pathSeed的随机路径必须确定性复现（日志/回归可重放）",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "自定义随机包络与速度倍率应写入实际pathConfig并缩放到角频率",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "自定义缩小/移动包络后随机轨迹仍须全程在用户包络内",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "超出监测ROI的随机轨迹包络应被拒绝",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "首个有效观测应起始航迹，位置等于观测、速度初始为0",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "6000mm跳变离群应被门限拒绝，不外推该伪观测",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "离群/无观测帧不得增加有效更新计数",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "连续丢失超过maxMissedFrames后航迹应撤销并回到lost",
+      "passed": true
+    },
+    {
+      "group": "目标跟踪/预测与串口闭环仿真",
+      "message": "航迹撤销后下一有效观测应能重捕/重新起始",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI 应以合法的任务书初始布局启动",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI 初始覆盖率应与核心函数复算一致",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "初始状态卡片应显示通过",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "KPI 间隙卡片应显示精确间隙数值",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "拖动 X 滑块后状态和同步数值域都应更新为 -200 mm",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "R1 X 移到 -200 mm 后应重算覆盖并保持合法（数值基线）",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "移动雷达后覆盖率应实时变化，而不是缓存旧值",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "拖动偏航角滑块后角度与数值域应同步为 -30°",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "改变 yaw 后应重算覆盖，且该测试布局仍合法",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "数值域输入 Y=20 mm 应反向同步滑块并更新状态",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "位置/角度变化后的覆盖率与精确间隙应同步重算",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "目标滑块应更新全局目标为 (0,3000)",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "目标在 +Y 时云台方位角应为 0°",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "移动后的目标应被双雷达同时探测到",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "双雷达探测状态标签应实时变为已探测",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "目标卡片局部 x 与距离标签应反映当前布局下的计算结果",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "双雷达均探测时两个局部读数回算全局的差应接近 0",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "双雷达同时探测时应提示共识有效及残差",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "目标置于 (0,0) 时两雷达均不应探测到（初始/当前测试布局的盲区）",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "盲区状态应显示在状态结构与目标结果卡片中",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "盲区时两张雷达卡应显示未探测",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "两封装中心重合时必须判定碰撞且布局非法",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "非法碰撞时状态卡片和间隙 KPI 应明确提示碰撞",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "非法状态消息应包含碰撞原因",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "恢复初始布局应恢复全部姿态、合法性和初始覆盖基线",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "配置的评分权重应进入状态并被后续优化读取",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "权重标签应实时显示当前权重",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "“盲区”预设应选择当前分类栅格中的真实盲区点",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "“重叠区”预设应选择当前双雷达重叠点",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "开启巡航后定时器应实际移动全局目标",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "巡航时按钮文字应切换为暂停",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "暂停巡航后目标位置不应继续漂移",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "暂停后按钮应恢复为开始巡航",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI 的自动优化应返回合法且评分提升的推荐布局",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "优化完成后滑块/状态应同步到推荐姿态",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "优化后主图重算的覆盖与约束应与优化报告一致",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "优化结果面板应显示评分、初始基线、提升和评价依据",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "自动优化完成后页脚应反馈完成状态",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI应新增第5个“轨迹”页（说明页顺延第6），保持原有标签功能",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "轨迹页控件初始值应来自放大后的默认随机轨迹配置",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "轨迹中心X/Y、X半宽、Y半高、速度倍率、seed字段应更新实际轨迹配置",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "轨迹参数预览应显示自定义包络宽高、幅值/频率缩放与固定seed",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "“恢复默认随机轨迹”应恢复放大包络、速度0.70、自动seed并刷新预览",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI固定seed后应传给下一次仿真",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI 每次运行应随机生成路径并记录pathSeed，生成241帧可回放结果",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI运行必须使用轨迹页设定：固定seed可复现，放大后的轨迹全程在可调包络内",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "跟踪回放应在左侧覆盖大图中叠加实时点位/轨迹overlay",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI 加载当前优化布局后随机路径跟踪仍应达到检测/精度/ACK阈值",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "默认“物理串口发送”关闭：无硬件时绝不打开或访问COM口",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI跟踪页v4.2默认勾选释放DTR/RTS并等待1.5s，串口状态接口含握手字段",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI“检测端口”应调用排序检测器，选择details排序首选并显示候选/已选反馈",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI串口检测tooltip应列出每个候选的排序分数/分类/依据供核对",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "跟踪仿真生成后应自动回放，帧索引增加且主图点位随帧更新",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "跟踪状态面板应实时显示真值/估计/预测/舵机/ACK信息",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI 仿真产生的首条PAN_SET应能独立解码/CRC正确并带正确TTL",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "暂停回放后帧索引应停止，按钮文字应变为继续回放",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "导出跟踪日志应生成含随机种子/原始命令帧/ACK的CSV与HEX日志",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "仿真/导出完成后界面应反馈闭环指标与导出状态",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "物理串口不可用/COM不存在时应自动回退仅虚拟仿真并提示失败",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "串口回退后应仍完成仿真、回放并在主图显示实时点位",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "保存推荐参数应写出 JSON、MATLAB 函数和 Markdown 三种产物",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "GUI 保存的推荐参数应位于项目根目录供后续使用",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "导出结果应写出当前快照 JSON 与 Markdown",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "改变布局后旧跟踪结果/主图overlay应清空、计时器停止，防止串用旧姿态数据",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "载入已保存推荐应恢复推荐姿态",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "载入推荐后面板应显示只读快照说明",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "按 Esc 退出键应销毁图窗（修复退出键无法退出）",
+      "passed": true
+    },
+    {
+      "group": "GUI 交互、动态目标与实时重绘",
+      "message": "CloseRequestFcn 以(src,event)双参数调用时应正常清理并销毁图窗",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "saveRecommendation 应生成 .json/.m/.md 三个推荐产物",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "推荐 JSON 应声明官方44×15 mm封装、统一前端中心探测原点及22 mm偏移",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "推荐 JSON 中的姿态应与优化器返回的数值一致",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "推荐 JSON 应保存精确间隙及合法/无碰撞结论",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "推荐 JSON 的覆盖/重叠/盲区面积及覆盖率应与核心结果一致",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "推荐 JSON 应记录评分、权重依据与优化搜索元数据",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "推荐快照默认目标应位于重叠区，且双雷达全局估计一致",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "推荐 MATLAB 函数文件应为可调用函数并带版本标识",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "推荐 Markdown 报告应涵盖机械约束、覆盖统计和模型边界",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "根目录 recommended_layout.m 与 recommended_layout.json 的核心数值应一致",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "recommended_layout() 的覆盖/盲区比例应与根目录 JSON 一致",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "导出的当前快照应包含当前布局的独立可复算间隙/面积",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "当前快照 Markdown 应包含动态目标坐标换算章节",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "track.exportLog 应生成跟踪CSV与逐帧HEX串口日志",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "导出日志应含完整命令/ACK hex、STOP以及控制字段",
+      "passed": true
+    },
+    {
+      "group": "推荐保存与导出产物一致性",
+      "message": "协议符号只允许 ±1，非法标定应被拒绝",
+      "passed": true
+    }
+  ]
+}

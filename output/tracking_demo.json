@@ -1,0 +1,104 @@
+{
+  "note": "推荐布局 + v4放大可调随机路径（默认包络X[-2800,2800]×Y[600,4500]mm、速度倍率0.70）固定演示seed=20261218（GUI默认每次自动随机）；10Hz官方帧；双雷达同帧融合、Kalman、预测、270°舵机与CRC/ACK回环。",
+  "pathSeed": 2.0261218E+7,
+  "randomizedPath": true,
+  "pathConfig": {
+    "name": "randomEnvelopeLissajous",
+    "center_mm": [
+      123.85225668827061,
+      2609.4970836373468
+    ],
+    "ampX_mm": 2204.6039353854021,
+    "ampY_mm": 1579.3553806849561,
+    "omegaX_rad_s": 0.38094976805561787,
+    "omegaY_rad_s": 0.27242499799498182,
+    "phaseX_rad": -1.2554116225983687,
+    "phaseY_rad": 2.7864763845762734,
+    "seed": 2.0261218E+7,
+    "speedScale": 0.7,
+    "envelopeX_mm": [
+      -2800,
+      2800
+    ],
+    "envelopeY_mm": [
+      600,
+      4500
+    ]
+  },
+  "metrics": {
+    "frames": 241,
+    "detectionRate1": 0.91701244813278,
+    "detectionRate2": 0.64730290456431538,
+    "anyDetectionRate": 0.93775933609958506,
+    "trackAvailableRate": 1,
+    "trackingUpdateRate": 0.93775933609958506,
+    "meanPositionError_mm": 37.561101518265531,
+    "rmsPositionError_mm": 45.555057340370645,
+    "p95PositionError_mm": 81.4351985358434,
+    "maxPositionError_mm": 205.15191337480746,
+    "meanVelocityError_mm_s": 121.70327248107364,
+    "meanPredictionError_mm": 61.08975421072855,
+    "rmsPredictionError_mm": 72.258086513704768,
+    "lookahead_s": 0.18,
+    "meanEstimatedSpeed_mm_s": 640.150584868712,
+    "maxSaturatedFrames": 0,
+    "maxRateLimitedFrames": 1,
+    "commandFrames": 241,
+    "ackOkFrames": 241,
+    "servoTravelMin_deg": 101.87598083818601,
+    "servoTravelMax_deg": 203.300168340752,
+    "pwmMin_us": 1255,
+    "pwmMax_us": 2006,
+    "stopAckOk": true
+  },
+  "finalTracker": {
+    "initialized": true,
+    "x": [
+      2410.394274316795,
+      2753.0059865204394,
+      164.12814992252575,
+      -451.73357802764849
+    ],
+    "P": [
+      [
+        847.065677730237,
+        0,
+        1391.9868734175006,
+        0
+      ],
+      [
+        0,
+        847.065677730237,
+        0,
+        1391.9868734175006
+      ],
+      [
+        1391.9868734175006,
+        0,
+        4998.88014161273,
+        0
+      ],
+      [
+        0,
+        1391.9868734175006,
+        0,
+        4998.88014161273
+      ]
+    ],
+    "missedFrames": 0,
+    "updates": 226,
+    "frames": 241,
+    "status": "tracking",
+    "lastUpdateFrame": 241
+  },
+  "firstCommandFrameHex": "A5 5A 01 01 00 00 06 00 B4 2D 01 5E 01 00 87 0B",
+  "firstAckFrameHex": "A5 5A 01 81 00 00 04 00 01 00 B4 2D FE 8D",
+  "stopFrameHex": "A5 5A 01 02 F1 00 00 00 CA E6",
+  "stopAckFrameHex": "A5 5A 01 81 F1 00 04 00 02 00 4C 45 BA 6B",
+  "rawFrameExample": "AA FF 03 00 37 0B 95 86 38 00 40 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 55 CC",
+  "trackingStatusCounts": {
+    "tracking": 226,
+    "coasting": 15,
+    "lost": 0
+  }
+}

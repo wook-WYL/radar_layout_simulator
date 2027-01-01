@@ -1,0 +1,27 @@
+{
+  "note": "若只看 ROI 覆盖率，将 w=[1 0 0]；该解覆盖率更高，但优先走廊有效重叠明显低于平衡推荐。",
+  "weights": {
+    "coverage": 1,
+    "blind": 0,
+    "usefulOverlap": 0
+  },
+  "pose1": {
+    "x": -175,
+    "y": 275,
+    "yaw": 62.5
+  },
+  "pose2": {
+    "x": 175,
+    "y": 275,
+    "yaw": -60
+  },
+  "gap_mm": 304.22172818598659,
+  "coverageRatio": 0.994,
+  "blindRatio": 0.006,
+  "overlapOverCoverage": 0.023832997987927564,
+  "usefulOverlapRatio": 0.065733333333333338,
+  "coveredArea_m2": 39.76,
+  "overlapArea_m2": 0.9476,
+  "blindArea_m2": 0.24,
+  "score": 0.994
+}

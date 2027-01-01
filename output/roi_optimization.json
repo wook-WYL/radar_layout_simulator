@@ -1,0 +1,248 @@
+{
+  "roiX_mm": [
+    -4000,
+    4000
+  ],
+  "roiY_mm": [
+    0,
+    5000
+  ],
+  "roiWidth_mm": 8000,
+  "roiDepth_mm": 5000,
+  "roiArea_m2": 40,
+  "bestStats": {
+    "gridStep_mm": 20,
+    "numCells": 100000,
+    "roiArea_mm2": 4.0E+7,
+    "radar1Area_mm2": 2.74644E+7,
+    "radar2Area_mm2": 2.74644E+7,
+    "coveredArea_mm2": 3.94328E+7,
+    "overlapArea_mm2": 1.5496E+7,
+    "blindArea_mm2": 567200,
+    "roiArea_m2": 40,
+    "radar1Area_m2": 27.4644,
+    "radar2Area_m2": 27.4644,
+    "coveredArea_m2": 39.4328,
+    "overlapArea_m2": 15.496,
+    "blindArea_m2": 0.5672,
+    "coverageRatio": 0.98582,
+    "blindRatio": 0.01418,
+    "overlapRatio_roi": 0.3874,
+    "overlapOverCoverage": 0.39297234789312452,
+    "priorityArea_mm2": 1.2E+7,
+    "priorityArea_m2": 12,
+    "priorityCoveredArea_mm2": 1.2E+7,
+    "priorityCoveredArea_m2": 12,
+    "priorityOverlapArea_mm2": 1.0936E+7,
+    "priorityOverlapArea_m2": 10.936,
+    "priorityCoverageRatio": 1,
+    "usefulOverlapRatio": 0.91133333333333333
+  },
+  "bestScore": 0.72837133333333326,
+  "objective": "maximize coveredArea (m2) subject to contains priority corridor, servo-reachable corners, coverageRatio>=minCoverageRatio",
+  "minCoverageRatio": 0.985,
+  "coverageRatio": 0.98582,
+  "blindRatio": 0.01418,
+  "coveredArea_m2": 39.4328,
+  "overlapArea_m2": 15.496,
+  "blindArea_m2": 0.5672,
+  "usefulOverlapRatio": 0.91133333333333333,
+  "candidatesEvaluated": 713,
+  "feasibleCount": 208,
+  "widthCandidates": [
+    3000,
+    3200,
+    3400,
+    3600,
+    3800,
+    4000,
+    4200,
+    4400,
+    4600,
+    4800,
+    5000,
+    5200,
+    5400,
+    5600,
+    5800,
+    6000,
+    6200,
+    6400,
+    6600,
+    6800,
+    7000,
+    7200,
+    7400,
+    7600,
+    7800,
+    8000,
+    8200,
+    8400,
+    8600,
+    8800,
+    9000
+  ],
+  "depthCandidates": [
+    5000,
+    5100,
+    5200,
+    5300,
+    5400,
+    5500,
+    5600,
+    5700,
+    5800,
+    5900,
+    6000,
+    6100,
+    6200,
+    6300,
+    6400,
+    6500,
+    6600,
+    6700,
+    6800,
+    6900,
+    7000,
+    7100,
+    7200
+  ],
+  "P": {
+    "modelVersion": "1.0",
+    "lengthUnit": "mm",
+    "angleUnit": "deg",
+    "packageLength_mm": 44,
+    "packageWidth_mm": 15,
+    "minGap_mm": 5,
+    "boardX_mm": [
+      -350,
+      350
+    ],
+    "boardY_mm": [
+      -300,
+      300
+    ],
+    "yawRange_deg": [
+      -180,
+      180
+    ],
+    "gimbal_mm": [
+      0,
+      0
+    ],
+    "fov_deg": 120,
+    "verticalFov_deg": 70,
+    "maxRange_mm": 6000,
+    "minRange_mm": 200,
+    "sensorOriginMode": "frontCenter",
+    "roiX_mm": [
+      -4000,
+      4000
+    ],
+    "roiY_mm": [
+      0,
+      5000
+    ],
+    "viewX_mm": [
+      -5400,
+      5400
+    ],
+    "viewY_mm": [
+      -1200,
+      6900
+    ],
+    "gridStep_mm": 20,
+    "priorityX_mm": [
+      -1500,
+      1500
+    ],
+    "priorityY_mm": [
+      1000,
+      5000
+    ],
+    "roiSearch": {
+      "widthMin_mm": 3000,
+      "widthMax_mm": 9000,
+      "widthStep_mm": 200,
+      "depthMin_mm": 5000,
+      "depthMax_mm": 7200,
+      "depthStep_mm": 100,
+      "yMin_mm": 0,
+      "minCoverageRatio": 0.985
+    },
+    "radar1": {
+      "x": -150,
+      "y": 0,
+      "yaw": -45
+    },
+    "radar2": {
+      "x": 150,
+      "y": 0,
+      "yaw": 45
+    },
+    "target_mm": [
+      0,
+      3000
+    ],
+    "weights": {
+      "coverage": 0.65,
+      "blind": 0.25,
+      "usefulOverlap": 0.1
+    },
+    "search": {
+      "coarseGridStep_mm": 100,
+      "refineGridStep_mm": 50,
+      "positionStep_mm": 25,
+      "yawStep_deg": 5,
+      "localStepXY_mm": 25,
+      "localStepYaw_deg": 5,
+      "minStepXY_mm": 3.125,
+      "minStepYaw_deg": 0.625,
+      "maxSeeds": 6,
+      "maxIterations": 80,
+      "minBoardMargin_mm": 5
+    },
+    "protocol": {
+      "xSign": 1,
+      "ySign": 1
+    }
+  },
+  "legacyV2_ROI": {
+    "roiX_mm": [
+      -3000,
+      3000
+    ],
+    "roiY_mm": [
+      0,
+      6000
+    ]
+  },
+  "legacyV2_stats": {
+    "gridStep_mm": 20,
+    "numCells": 90000,
+    "roiArea_mm2": 3.6E+7,
+    "radar1Area_mm2": 2.72804E+7,
+    "radar2Area_mm2": 2.72804E+7,
+    "coveredArea_mm2": 3.48408E+7,
+    "overlapArea_mm2": 1.972E+7,
+    "blindArea_mm2": 1.1592E+6,
+    "roiArea_m2": 36,
+    "radar1Area_m2": 27.2804,
+    "radar2Area_m2": 27.2804,
+    "coveredArea_m2": 34.8408,
+    "overlapArea_m2": 19.72,
+    "blindArea_m2": 1.1592,
+    "coverageRatio": 0.9678,
+    "blindRatio": 0.0322,
+    "overlapRatio_roi": 0.54777777777777781,
+    "overlapOverCoverage": 0.5660030768524259,
+    "priorityArea_mm2": 1.2E+7,
+    "priorityArea_m2": 12,
+    "priorityCoveredArea_mm2": 1.2E+7,
+    "priorityCoveredArea_m2": 12,
+    "priorityOverlapArea_mm2": 1.0936E+7,
+    "priorityOverlapArea_m2": 10.936,
+    "priorityCoverageRatio": 1,
+    "usefulOverlapRatio": 0.91133333333333333
+  }
+}
